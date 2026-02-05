@@ -25,7 +25,3 @@ The project promotes community food sharing and helps reduce food waste through 
 - Object-Oriented Programming (OOP)
 
 ---
-
-## 📂 Project Structure
-
-# FoodShare-Swing-App
